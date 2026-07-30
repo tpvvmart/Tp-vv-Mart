@@ -1,0 +1,10 @@
+{
+  "name": "Remix TP VV MART",
+  "description": "Tamil \u0026 English Grocery Shopping App for Jaffna \u0026 Islands with WhatsApp Ordering and Admin Panel",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
